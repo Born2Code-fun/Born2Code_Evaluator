@@ -180,7 +180,7 @@ When contributing to mini-moulinette, please be sure to follow our code of condu
 ## Authors
 
 [Khairul Haaziq](https://github.com/khairulhaaziq)
-
+[Edited Born2Code Teams](https://github.com/Born2Code-fun)
 
 ## Contributors
 
@@ -190,3 +190,4 @@ When contributing to mini-moulinette, please be sure to follow our code of condu
 ## License
 
 MIT. Copyright 2023 [Khairul Haaziq](https://github.com/khairulhaaziq).
+MIT. Copyright 2026 [Boorn2Code Teams](https://github.com/Born2Code-fun).
